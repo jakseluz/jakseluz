@@ -50,6 +50,9 @@
   <a href="https://www.latex-project.org/" target="_blank">
     <img src="https://skillicons.dev/icons?i=latex" alt="LaTeX" />
   </a>
+  <a href="https://www.swi-prolog.org/" target="_blank">
+    <img width=50px src="https://www.swi-prolog.org/download/logo/swipl-128.png" alt="Prolog" />
+  </a>
 </p>
 
 ---
